@@ -1,91 +1,75 @@
+# Hi, I'm Bundi Ibrahim 👋
 
+### Cybersecurity · Defensive Security · AI Automation
 
-Hello, I'm Bundi Ibrahim 
+I'm building practical security tools and documented labs, and using AI and Python to automate the repetitive parts of security work, such as alert triage, log analysis and phishing investigation.
 
-Cybersecurity Enthusiast | Security Research & Defensive Security
+> **Learning. Building. Securing.**
 
-🧑‍💻 About Me
-
-I am a cybersecurity professional focused on understanding, identifying, analysing and mitigating digital security threats.
-
-My journey in cybersecurity is built around practical learning, continuous improvement, ethical conduct and hands-on experimentation in authorised environments.
-
-I have developed  and still developing skills across networking, Linux administration, security fundamentals, vulnerability assessment, network analysis and incident investigation.
-
-- 🔐 Exploring cybersecurity and information security.
-- 🌐 Learning network security and network protocols.
-- 🐧 Practising Linux system administration.
-- 🔍 Developing analytical and investigative skills.
-- 🛠️ Building practical cybersecurity projects and labs.
-- 📚 Committed to continuous learning and professional growth.
-- ⚖️ Practising ethically within authorised environments.
-
-
-  🎯 My Cybersecurity Focus
-
-| Domain | Focus |
-|---|---|
-| Network Security | Network protocols, traffic analysis, network defence |
-| Linux Security | Linux administration, permissions and hardening |
-| Security Fundamentals | Threats, vulnerabilities, risk and security controls |
-| Vulnerability Assessment | Identifying, analysing and documenting security weaknesses |
-| Web Security | OWASP principles and web application vulnerabilities |
-| Incident Response | Alert analysis, investigation and incident documentation |
-| Python & Automation | Security scripting and automation fundamentals |
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ---
 
+## 🚀 Featured Projects
 
+| Project | What it does | Tech | Status |
+|---|---|---|---|
+| **Phishing Triage Bot** | Analyses suspicious emails (headers, links, wording) and returns a risk verdict. AI-written explanation planned. | Python | 🟢 In progress |
+| **Log Anomaly Hunter** | Detects brute-force attempts and unusual activity in authentication logs. | Python, Linux | 🟡 Next |
+| **Secrets Guard** | Scans repositories for leaked keys and credentials, with CI integration. | Python, GitHub Actions | 🟡 Planned |
+| **Security News Digest** | Automated daily summary of new CVEs and security news. | Python, AI APIs | 🟡 Planned |
 
- 🔬 Practical Labs & Projects
-
-I use practical labs to develop my technical skills, test concepts and document my findings.
-
-| Project | Description | Status |
+## 🔬 Security Labs
+| Lab | Focus | Status |
 |---|---|---|
-| Network Traffic Analysis | Analyse network traffic using Wireshark | 🟡 Planned |
-| Linux System Hardening | Apply and document Linux security controls | 🟡 Planned |
-| Network Discovery Lab | Explore network discovery using Nmap in an authorised lab | 🟡 Planned |
-| Python Security Script | Build basic security automation scripts | 🟡 Planned |
-| Phishing Email Analysis | Investigate suspicious email characteristics | 🟡 Planned |
-| Vulnerability Assessment | Assess a deliberately vulnerable lab environment | 🟡 Planned |
-| Incident Investigation | Analyse simulated security events and logs | 🟡 Planned |
-
-📂 Project Documentation
-
-Every project will include:
-
-- Objective:  What I intended to investigate.
-- Environment:  Tools, operating systems and lab setup.
-- Methodology: Steps taken during the investigation.
-- Findings:  Evidence and observations.
-- Risk Analysis:  Security implications of the findings.
-- Remediation:  Recommended security improvements.
-- Lessons Learned: Skills and knowledge acquired.
-
-My projects are documented in individual repositories as they are completed.
+| Network Traffic Analysis | Wireshark, protocols, spotting suspicious traffic | 🟡 Planned |
+| Network Discovery | Nmap scanning in an authorised lab | 🟡 Planned |
+| Linux System Hardening | Permissions, services, before/after results | 🟡 Planned |
+| Vulnerability Assessment | Assessing a deliberately vulnerable machine | 🟡 Planned |
+| Incident Investigation | Analysing simulated logs and security events | 🟡 Planned |
 
 
+## 🎯 Focus Areas
 
- 📚 Hands-on Roadmap
+| Area | What I'm working on |
+|---|---|
+| 🌐 Network Security | Protocols, traffic analysis, network defence |
+| 🐧 Linux Security | Administration, permissions, hardening |
+| 🔍 Incident Response | Alert analysis, investigation, documentation |
+| 🕸️ Web Security | OWASP principles and common vulnerabilities |
+| 🛡️ Vulnerability Assessment | Finding, rating and reporting weaknesses |
+| 🤖 AI & Automation | Python scripts and LLM-assisted security workflows |
 
-- [ ] Computer and operating system fundamentals
-- [ ] Networking fundamentals
-- [ ] TCP/IP, DNS, DHCP and HTTP/HTTPS
-- [ ] Linux command-line proficiency
-- [ ] Windows system administration
-- [ ] Cybersecurity principles and CIA triad
-- [ ] Authentication, authorization and encryption
-- [ ] Python scripting
-- [ ] Bash scripting
-- [ ] Network traffic analysis with Wireshark
-- [ ] Network discovery and enumeration with Nmap
-- [ ] Web security fundamentals
-- [ ] Vulnerability assessment methodologies
-- [ ] Security logging and monitoring
-- [ ] Incident response fundamentals
-- [ ] Practical cybersecurity lab projects
-- [ ] Professional portfolio development.
+---
+
+## 🗺️ Learning Roadmap
+
+- [ ] **Foundations:** operating systems, networking, TCP/IP, DNS, HTTP/HTTPS
+- [ ] **Core skills:** Linux command line, Python and Bash scripting
+- [ ] **Security basics:** CIA triad, authentication, encryption, web security
+- [ ] **Hands-on:** Wireshark, Nmap, vulnerability assessment labs
+- [ ] **Blue team:** logging, monitoring, incident response
+- [ ] **Portfolio:** documented projects, write-ups, certifications
+
+
+
+---
+
+## ⚖️ Ethics & Responsible Practice
+
+All scanning, testing and assessments in my work are done in **authorised environments, controlled labs, or systems I have permission to test**. I value responsible disclosure, privacy and the ethical use of technology.
+
+---
+
+## 📫 Connect
+
+- 💼 LinkedIn: www.linkedin.com/in/bundi-nyakundi-167024237
+- 📧 Email: bundinyakundiok@gmail.com
+
 
  📊 My  Philosophy.
 
