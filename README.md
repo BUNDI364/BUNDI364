@@ -12,7 +12,7 @@ I'm building practical security tools and documented labs, and using AI and Pyth
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
----
+-
 
 ## 🚀 Featured Projects
 
