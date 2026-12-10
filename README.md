@@ -20,8 +20,8 @@ I'm building practical security tools and documented labs, and using AI and Pyth
 |---|---|---|---|
 | [**Phishing Triage Bot**](https://github.com/BUNDI364/phishing-triage-bot) | Analyses suspicious emails (headers, links, wording) and returns a risk verdict. | Python | ✅ Complete |
 | [**Log Anomaly Hunter** ](https://github.com/BUNDI364/log-anomaly-hunter) | Detects brute-force attempts and unusual activity in authentication logs. | Python, Linux | ✅ Complete |
-| **Secrets Guard** | Scans repositories for leaked keys and credentials, with CI integration. | Python, GitHub Actions | 🟢 In progress |
-| **Security News Digest** | Automated daily summary of new CVEs and security news. | Python, AI APIs | 🟡 Planned |
+| [**Secrets Guard** ](https://github.com/BUNDI364/secrets-guard). | Scans repositories for leaked keys and credentials, with CI integration. | Python, GitHub Actions |  ✅Complete |
+| **Security News Digest** | Automated daily summary of new CVEs and security news. | Python, AI APIs |  🟢 In progress |
 ## 🔬 Security Labs
 | Lab | Focus | Status |
 |---|---|---|
