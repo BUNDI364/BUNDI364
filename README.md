@@ -85,6 +85,6 @@ All security testing, network scanning and vulnerability assessments featured in
 
 I value responsible disclosure, privacy, integrity and the ethical use of technology.
 
- 🚀 Learning. Building. Securing.
+ 🚀 Learning. Building. Securin.
 
 
